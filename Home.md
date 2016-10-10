@@ -1,4 +1,4 @@
-Welcome to the l293d wiki!
+Python module to drive DC motors from a Raspberry Pi using the L293D chip
 
 1. [Installation](https://github.com/jamesevickery/l293d/wiki/Installation)
 2. [Hardware Setup](https://github.com/jamesevickery/l293d/wiki/Hardware-Setup)
