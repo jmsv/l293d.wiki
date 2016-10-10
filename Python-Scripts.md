@@ -1,5 +1,3 @@
-## Python Scripts
-
 1. ### Import the module:
    
    ```import l293d.driver as l293d```
