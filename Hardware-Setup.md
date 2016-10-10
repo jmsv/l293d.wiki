@@ -17,12 +17,12 @@ The L293D driver chips are very cheap to buy: I bought a bag of five [from Amazo
    - The Pi's ground (GND) → Breadboard ground rail(s)
    - Ground rail(s) → L293D pins 4, 5, 12, and 13 pins (the middle ones)
    
-   ![motor_chip-numbering](http://i.imgur.com/RLGyWst.png)
+   ![motor_chip-numbering](http://i.imgur.com/RLGyWst.png?2)
    
 
    The circuit should look like this:
 
-   ![motor_power-pins](http://i.imgur.com/awtfujg.png)
+   ![motor_power-pins](http://i.imgur.com/awtfujg.png?1)
    
 2. ### Data wires
 
