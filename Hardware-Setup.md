@@ -36,14 +36,14 @@ The L293D driver chips are very cheap to buy: I bought a bag of five [from Amazo
    
    Your circuit should now look something like this:
 
-   ![motor_data-pins](http://i.imgur.com/h5OQFZT.png)
+   ![motor_data-pins](http://i.imgur.com/h5OQFZT.png?1)
 
 3. ### Adding a motor
 
    - Motor wire 1 → L293D pin 3
    - Motor wire 2 → L293D pin 6
    
-   ![motor_one-motor](http://i.imgur.com/0PWp7vN.png)
+   ![motor_one-motor](http://i.imgur.com/0PWp7vN.png?1)
 
    You will also need to connect the battery pack to the power rail and the common ground rail - the one that connects to the L293D's pin 8.
    
@@ -66,4 +66,4 @@ The L293D driver chips are very cheap to buy: I bought a bag of five [from Amazo
    
    The circuit should now look something like this:
    
-   ![motor_two-motors](http://i.imgur.com/ryYQOr4.png)
+   ![motor_two-motors](http://i.imgur.com/ryYQOr4.png?1)
