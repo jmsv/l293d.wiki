@@ -1,5 +1,3 @@
-## Hardware Setup
-
 You will need:
 
 - Raspberry Pi
